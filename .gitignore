@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Kredensial & konfigurasi lokal
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Log Airflow / ETL
+logs/
+*.log
+
+# IDE & alat bantu
+.idea/
+.vscode/
+.claude/
+
+# Sistem operasi & file sementara Office
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*

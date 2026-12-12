@@ -1,0 +1,1494 @@
+{
+ "source": "MOCK - Panel Harga Badan Pangan Nasional",
+ "generated_at": "2026-12-12T22:45:21",
+ "data": [
+  {
+   "commodity_name": "Bawang Merah",
+   "date": "2026-01-01",
+   "national_consumer_price": 37400,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Merah",
+   "date": "2026-01-02",
+   "national_consumer_price": 37350,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Merah",
+   "date": "2026-01-03",
+   "national_consumer_price": 37450,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Merah",
+   "date": "2026-01-04",
+   "national_consumer_price": 37250,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Merah",
+   "date": "2026-01-05",
+   "national_consumer_price": 37100,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Merah",
+   "date": "2026-01-06",
+   "national_consumer_price": 36900,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Merah",
+   "date": "2026-01-07",
+   "national_consumer_price": 37050,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Merah",
+   "date": "2026-01-08",
+   "national_consumer_price": 36950,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Merah",
+   "date": "2026-01-09",
+   "national_consumer_price": 37050,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Merah",
+   "date": "2026-01-10",
+   "national_consumer_price": 37550,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Merah",
+   "date": "2026-01-11",
+   "national_consumer_price": 37200,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Merah",
+   "date": "2026-01-12",
+   "national_consumer_price": 37550,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Merah",
+   "date": "2026-01-13",
+   "national_consumer_price": 37500,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Merah",
+   "date": "2026-01-14",
+   "national_consumer_price": 37650,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Merah",
+   "date": "2026-01-15",
+   "national_consumer_price": 37900,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Merah",
+   "date": "2026-01-16",
+   "national_consumer_price": 38100,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Merah",
+   "date": "2026-01-17",
+   "national_consumer_price": 38300,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Merah",
+   "date": "2026-01-18",
+   "national_consumer_price": 38150,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Merah",
+   "date": "2026-01-19",
+   "national_consumer_price": 38150,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Merah",
+   "date": "2026-01-20",
+   "national_consumer_price": 37900,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Merah",
+   "date": "2026-01-21",
+   "national_consumer_price": 38000,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Merah",
+   "date": "2026-01-22",
+   "national_consumer_price": 37900,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Merah",
+   "date": "2026-01-23",
+   "national_consumer_price": 37900,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Merah",
+   "date": "2026-01-24",
+   "national_consumer_price": 37900,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Merah",
+   "date": "2026-01-25",
+   "national_consumer_price": 38100,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Merah",
+   "date": "2026-01-26",
+   "national_consumer_price": 37850,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Merah",
+   "date": "2026-01-27",
+   "national_consumer_price": 37550,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Merah",
+   "date": "2026-01-28",
+   "national_consumer_price": 37600,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Merah",
+   "date": "2026-01-29",
+   "national_consumer_price": 37750,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Merah",
+   "date": "2026-01-30",
+   "national_consumer_price": 37500,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Merah",
+   "date": "2026-01-31",
+   "national_consumer_price": 38150,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Putih",
+   "date": "2026-01-01",
+   "national_consumer_price": 35100,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Putih",
+   "date": "2026-01-02",
+   "national_consumer_price": 35400,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Putih",
+   "date": "2026-01-03",
+   "national_consumer_price": 35650,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Putih",
+   "date": "2026-01-04",
+   "national_consumer_price": 35700,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Putih",
+   "date": "2026-01-05",
+   "national_consumer_price": 36000,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Putih",
+   "date": "2026-01-06",
+   "national_consumer_price": 36000,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Putih",
+   "date": "2026-01-07",
+   "national_consumer_price": 35550,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Putih",
+   "date": "2026-01-08",
+   "national_consumer_price": 36100,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Putih",
+   "date": "2026-01-09",
+   "national_consumer_price": 35700,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Putih",
+   "date": "2026-01-10",
+   "national_consumer_price": 35900,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Putih",
+   "date": "2026-01-11",
+   "national_consumer_price": 35800,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Putih",
+   "date": "2026-01-12",
+   "national_consumer_price": 35700,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Putih",
+   "date": "2026-01-13",
+   "national_consumer_price": 35350,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Putih",
+   "date": "2026-01-14",
+   "national_consumer_price": 35000,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Putih",
+   "date": "2026-01-15",
+   "national_consumer_price": 35000,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Putih",
+   "date": "2026-01-16",
+   "national_consumer_price": 34850,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Putih",
+   "date": "2026-01-17",
+   "national_consumer_price": 35100,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Putih",
+   "date": "2026-01-18",
+   "national_consumer_price": 35500,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Putih",
+   "date": "2026-01-19",
+   "national_consumer_price": 35150,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Putih",
+   "date": "2026-01-20",
+   "national_consumer_price": 34800,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Putih",
+   "date": "2026-01-21",
+   "national_consumer_price": 34750,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Putih",
+   "date": "2026-01-22",
+   "national_consumer_price": 34900,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Putih",
+   "date": "2026-01-23",
+   "national_consumer_price": 35150,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Putih",
+   "date": "2026-01-24",
+   "national_consumer_price": 35150,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Putih",
+   "date": "2026-01-25",
+   "national_consumer_price": 35000,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Putih",
+   "date": "2026-01-26",
+   "national_consumer_price": 35150,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Putih",
+   "date": "2026-01-27",
+   "national_consumer_price": 35300,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Putih",
+   "date": "2026-01-28",
+   "national_consumer_price": 35400,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Putih",
+   "date": "2026-01-29",
+   "national_consumer_price": 35100,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Putih",
+   "date": "2026-01-30",
+   "national_consumer_price": 35200,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Bawang Putih",
+   "date": "2026-01-31",
+   "national_consumer_price": 35150,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Cabai Merah Keriting",
+   "date": "2026-01-01",
+   "national_consumer_price": 46450,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Cabai Merah Keriting",
+   "date": "2026-01-02",
+   "national_consumer_price": 46900,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Cabai Merah Keriting",
+   "date": "2026-01-03",
+   "national_consumer_price": 47050,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Cabai Merah Keriting",
+   "date": "2026-01-04",
+   "national_consumer_price": 46700,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Cabai Merah Keriting",
+   "date": "2026-01-05",
+   "national_consumer_price": 46350,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Cabai Merah Keriting",
+   "date": "2026-01-06",
+   "national_consumer_price": 46950,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Cabai Merah Keriting",
+   "date": "2026-01-07",
+   "national_consumer_price": 47600,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Cabai Merah Keriting",
+   "date": "2026-01-08",
+   "national_consumer_price": 46800,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Cabai Merah Keriting",
+   "date": "2026-01-09",
+   "national_consumer_price": 47000,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Cabai Merah Keriting",
+   "date": "2026-01-10",
+   "national_consumer_price": 47250,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Cabai Merah Keriting",
+   "date": "2026-01-11",
+   "national_consumer_price": 47500,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Cabai Merah Keriting",
+   "date": "2026-01-12",
+   "national_consumer_price": 47450,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Cabai Merah Keriting",
+   "date": "2026-01-13",
+   "national_consumer_price": 47050,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Cabai Merah Keriting",
+   "date": "2026-01-14",
+   "national_consumer_price": 47950,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Cabai Merah Keriting",
+   "date": "2026-01-15",
+   "national_consumer_price": 48250,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Cabai Merah Keriting",
+   "date": "2026-01-16",
+   "national_consumer_price": 48200,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Cabai Merah Keriting",
+   "date": "2026-01-17",
+   "national_consumer_price": 48050,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Cabai Merah Keriting",
+   "date": "2026-01-18",
+   "national_consumer_price": 47600,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Cabai Merah Keriting",
+   "date": "2026-01-19",
+   "national_consumer_price": 47350,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Cabai Merah Keriting",
+   "date": "2026-01-20",
+   "national_consumer_price": 47250,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Cabai Merah Keriting",
+   "date": "2026-01-21",
+   "national_consumer_price": 46750,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Cabai Merah Keriting",
+   "date": "2026-01-22",
+   "national_consumer_price": 47200,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Cabai Merah Keriting",
+   "date": "2026-01-23",
+   "national_consumer_price": 47100,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Cabai Merah Keriting",
+   "date": "2026-01-24",
+   "national_consumer_price": 47200,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Cabai Merah Keriting",
+   "date": "2026-01-25",
+   "national_consumer_price": 46750,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Cabai Merah Keriting",
+   "date": "2026-01-26",
+   "national_consumer_price": 46550,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Cabai Merah Keriting",
+   "date": "2026-01-27",
+   "national_consumer_price": 46000,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Cabai Merah Keriting",
+   "date": "2026-01-28",
+   "national_consumer_price": 45850,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Cabai Merah Keriting",
+   "date": "2026-01-29",
+   "national_consumer_price": 44950,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Cabai Merah Keriting",
+   "date": "2026-01-30",
+   "national_consumer_price": 44700,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Cabai Merah Keriting",
+   "date": "2026-01-31",
+   "national_consumer_price": 44150,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Daging Ayam Ras",
+   "date": "2026-01-01",
+   "national_consumer_price": 35300,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Daging Ayam Ras",
+   "date": "2026-01-02",
+   "national_consumer_price": 34850,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Daging Ayam Ras",
+   "date": "2026-01-03",
+   "national_consumer_price": 34700,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Daging Ayam Ras",
+   "date": "2026-01-04",
+   "national_consumer_price": 35000,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Daging Ayam Ras",
+   "date": "2026-01-05",
+   "national_consumer_price": 35000,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Daging Ayam Ras",
+   "date": "2026-01-06",
+   "national_consumer_price": 35350,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Daging Ayam Ras",
+   "date": "2026-01-07",
+   "national_consumer_price": 35350,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Daging Ayam Ras",
+   "date": "2026-01-08",
+   "national_consumer_price": 35050,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Daging Ayam Ras",
+   "date": "2026-01-09",
+   "national_consumer_price": 35200,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Daging Ayam Ras",
+   "date": "2026-01-10",
+   "national_consumer_price": 35000,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Daging Ayam Ras",
+   "date": "2026-01-11",
+   "national_consumer_price": 34850,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Daging Ayam Ras",
+   "date": "2026-01-12",
+   "national_consumer_price": 34400,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Daging Ayam Ras",
+   "date": "2026-01-13",
+   "national_consumer_price": 34700,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Daging Ayam Ras",
+   "date": "2026-01-14",
+   "national_consumer_price": 34500,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Daging Ayam Ras",
+   "date": "2026-01-15",
+   "national_consumer_price": 34850,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Daging Ayam Ras",
+   "date": "2026-01-16",
+   "national_consumer_price": 34750,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Daging Ayam Ras",
+   "date": "2026-01-17",
+   "national_consumer_price": 34900,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Daging Ayam Ras",
+   "date": "2026-01-18",
+   "national_consumer_price": 35050,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Daging Ayam Ras",
+   "date": "2026-01-19",
+   "national_consumer_price": 35200,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Daging Ayam Ras",
+   "date": "2026-01-20",
+   "national_consumer_price": 35550,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Daging Ayam Ras",
+   "date": "2026-01-21",
+   "national_consumer_price": 36050,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Daging Ayam Ras",
+   "date": "2026-01-22",
+   "national_consumer_price": 35800,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Daging Ayam Ras",
+   "date": "2026-01-23",
+   "national_consumer_price": 36200,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Daging Ayam Ras",
+   "date": "2026-01-24",
+   "national_consumer_price": 36450,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Daging Ayam Ras",
+   "date": "2026-01-25",
+   "national_consumer_price": 36500,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Daging Ayam Ras",
+   "date": "2026-01-26",
+   "national_consumer_price": 36750,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Daging Ayam Ras",
+   "date": "2026-01-27",
+   "national_consumer_price": 36550,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Daging Ayam Ras",
+   "date": "2026-01-28",
+   "national_consumer_price": 36200,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Daging Ayam Ras",
+   "date": "2026-01-29",
+   "national_consumer_price": 36350,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Daging Ayam Ras",
+   "date": "2026-01-30",
+   "national_consumer_price": 36200,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Daging Ayam Ras",
+   "date": "2026-01-31",
+   "national_consumer_price": 36250,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Gula Pasir",
+   "date": "2026-01-01",
+   "national_consumer_price": 16850,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Gula Pasir",
+   "date": "2026-01-02",
+   "national_consumer_price": 16800,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Gula Pasir",
+   "date": "2026-01-03",
+   "national_consumer_price": 16700,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Gula Pasir",
+   "date": "2026-01-04",
+   "national_consumer_price": 16600,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Gula Pasir",
+   "date": "2026-01-05",
+   "national_consumer_price": 16850,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Gula Pasir",
+   "date": "2026-01-06",
+   "national_consumer_price": 17050,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Gula Pasir",
+   "date": "2026-01-07",
+   "national_consumer_price": 17200,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Gula Pasir",
+   "date": "2026-01-08",
+   "national_consumer_price": 17100,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Gula Pasir",
+   "date": "2026-01-09",
+   "national_consumer_price": 16950,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Gula Pasir",
+   "date": "2026-01-10",
+   "national_consumer_price": 17150,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Gula Pasir",
+   "date": "2026-01-11",
+   "national_consumer_price": 17450,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Gula Pasir",
+   "date": "2026-01-12",
+   "national_consumer_price": 17450,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Gula Pasir",
+   "date": "2026-01-13",
+   "national_consumer_price": 17550,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Gula Pasir",
+   "date": "2026-01-14",
+   "national_consumer_price": 17650,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Gula Pasir",
+   "date": "2026-01-15",
+   "national_consumer_price": 17800,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Gula Pasir",
+   "date": "2026-01-16",
+   "national_consumer_price": 17900,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Gula Pasir",
+   "date": "2026-01-17",
+   "national_consumer_price": 17900,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Gula Pasir",
+   "date": "2026-01-18",
+   "national_consumer_price": 17800,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Gula Pasir",
+   "date": "2026-01-19",
+   "national_consumer_price": 17850,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Gula Pasir",
+   "date": "2026-01-20",
+   "national_consumer_price": 17750,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Gula Pasir",
+   "date": "2026-01-21",
+   "national_consumer_price": 17650,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Gula Pasir",
+   "date": "2026-01-22",
+   "national_consumer_price": 17850,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Gula Pasir",
+   "date": "2026-01-23",
+   "national_consumer_price": 17850,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Gula Pasir",
+   "date": "2026-01-24",
+   "national_consumer_price": 17950,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Gula Pasir",
+   "date": "2026-01-25",
+   "national_consumer_price": 18100,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Gula Pasir",
+   "date": "2026-01-26",
+   "national_consumer_price": 17950,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Gula Pasir",
+   "date": "2026-01-27",
+   "national_consumer_price": 18100,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Gula Pasir",
+   "date": "2026-01-28",
+   "national_consumer_price": 18150,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Gula Pasir",
+   "date": "2026-01-29",
+   "national_consumer_price": 18400,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Gula Pasir",
+   "date": "2026-01-30",
+   "national_consumer_price": 18400,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Gula Pasir",
+   "date": "2026-01-31",
+   "national_consumer_price": 18350,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Minyak Goreng Curah",
+   "date": "2026-01-01",
+   "national_consumer_price": 18750,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Minyak Goreng Curah",
+   "date": "2026-01-02",
+   "national_consumer_price": 18650,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Minyak Goreng Curah",
+   "date": "2026-01-03",
+   "national_consumer_price": 18700,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Minyak Goreng Curah",
+   "date": "2026-01-04",
+   "national_consumer_price": 18600,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Minyak Goreng Curah",
+   "date": "2026-01-05",
+   "national_consumer_price": 18300,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Minyak Goreng Curah",
+   "date": "2026-01-06",
+   "national_consumer_price": 18350,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Minyak Goreng Curah",
+   "date": "2026-01-07",
+   "national_consumer_price": 18200,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Minyak Goreng Curah",
+   "date": "2026-01-08",
+   "national_consumer_price": 18000,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Minyak Goreng Curah",
+   "date": "2026-01-09",
+   "national_consumer_price": 18000,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Minyak Goreng Curah",
+   "date": "2026-01-10",
+   "national_consumer_price": 18050,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Minyak Goreng Curah",
+   "date": "2026-01-11",
+   "national_consumer_price": 18250,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Minyak Goreng Curah",
+   "date": "2026-01-12",
+   "national_consumer_price": 18200,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Minyak Goreng Curah",
+   "date": "2026-01-13",
+   "national_consumer_price": 17950,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Minyak Goreng Curah",
+   "date": "2026-01-14",
+   "national_consumer_price": 18300,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Minyak Goreng Curah",
+   "date": "2026-01-15",
+   "national_consumer_price": 18550,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Minyak Goreng Curah",
+   "date": "2026-01-16",
+   "national_consumer_price": 18400,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Minyak Goreng Curah",
+   "date": "2026-01-17",
+   "national_consumer_price": 18400,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Minyak Goreng Curah",
+   "date": "2026-01-18",
+   "national_consumer_price": 18050,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Minyak Goreng Curah",
+   "date": "2026-01-19",
+   "national_consumer_price": 18050,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Minyak Goreng Curah",
+   "date": "2026-01-20",
+   "national_consumer_price": 18000,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Minyak Goreng Curah",
+   "date": "2026-01-21",
+   "national_consumer_price": 17800,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Minyak Goreng Curah",
+   "date": "2026-01-22",
+   "national_consumer_price": 17850,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Minyak Goreng Curah",
+   "date": "2026-01-23",
+   "national_consumer_price": 17700,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Minyak Goreng Curah",
+   "date": "2026-01-24",
+   "national_consumer_price": 17850,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Minyak Goreng Curah",
+   "date": "2026-01-25",
+   "national_consumer_price": 17750,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Minyak Goreng Curah",
+   "date": "2026-01-26",
+   "national_consumer_price": 17700,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Minyak Goreng Curah",
+   "date": "2026-01-27",
+   "national_consumer_price": 17650,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Minyak Goreng Curah",
+   "date": "2026-01-28",
+   "national_consumer_price": 17700,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Minyak Goreng Curah",
+   "date": "2026-01-29",
+   "national_consumer_price": 17500,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Minyak Goreng Curah",
+   "date": "2026-01-30",
+   "national_consumer_price": 17350,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Minyak Goreng Curah",
+   "date": "2026-01-31",
+   "national_consumer_price": 17500,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Telur Ayam Ras",
+   "date": "2026-01-01",
+   "national_consumer_price": 27900,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Telur Ayam Ras",
+   "date": "2026-01-02",
+   "national_consumer_price": 27950,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Telur Ayam Ras",
+   "date": "2026-01-03",
+   "national_consumer_price": 27700,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Telur Ayam Ras",
+   "date": "2026-01-04",
+   "national_consumer_price": 27800,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Telur Ayam Ras",
+   "date": "2026-01-05",
+   "national_consumer_price": 27650,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Telur Ayam Ras",
+   "date": "2026-01-06",
+   "national_consumer_price": 27650,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Telur Ayam Ras",
+   "date": "2026-01-07",
+   "national_consumer_price": 27650,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Telur Ayam Ras",
+   "date": "2026-01-08",
+   "national_consumer_price": 27400,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Telur Ayam Ras",
+   "date": "2026-01-09",
+   "national_consumer_price": 27400,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Telur Ayam Ras",
+   "date": "2026-01-10",
+   "national_consumer_price": 27150,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Telur Ayam Ras",
+   "date": "2026-01-11",
+   "national_consumer_price": 26950,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Telur Ayam Ras",
+   "date": "2026-01-12",
+   "national_consumer_price": 26750,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Telur Ayam Ras",
+   "date": "2026-01-13",
+   "national_consumer_price": 26600,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Telur Ayam Ras",
+   "date": "2026-01-14",
+   "national_consumer_price": 26600,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Telur Ayam Ras",
+   "date": "2026-01-15",
+   "national_consumer_price": 26600,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Telur Ayam Ras",
+   "date": "2026-01-16",
+   "national_consumer_price": 26550,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Telur Ayam Ras",
+   "date": "2026-01-17",
+   "national_consumer_price": 26550,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Telur Ayam Ras",
+   "date": "2026-01-18",
+   "national_consumer_price": 26350,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Telur Ayam Ras",
+   "date": "2026-01-19",
+   "national_consumer_price": 26350,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Telur Ayam Ras",
+   "date": "2026-01-20",
+   "national_consumer_price": 26400,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Telur Ayam Ras",
+   "date": "2026-01-21",
+   "national_consumer_price": 26400,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Telur Ayam Ras",
+   "date": "2026-01-22",
+   "national_consumer_price": 26500,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Telur Ayam Ras",
+   "date": "2026-01-23",
+   "national_consumer_price": 26200,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Telur Ayam Ras",
+   "date": "2026-01-24",
+   "national_consumer_price": 26350,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Telur Ayam Ras",
+   "date": "2026-01-25",
+   "national_consumer_price": 25950,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Telur Ayam Ras",
+   "date": "2026-01-26",
+   "national_consumer_price": 26000,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Telur Ayam Ras",
+   "date": "2026-01-27",
+   "national_consumer_price": 26050,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Telur Ayam Ras",
+   "date": "2026-01-28",
+   "national_consumer_price": 26150,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Telur Ayam Ras",
+   "date": "2026-01-29",
+   "national_consumer_price": 26250,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Telur Ayam Ras",
+   "date": "2026-01-30",
+   "national_consumer_price": 25850,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Telur Ayam Ras",
+   "date": "2026-01-31",
+   "national_consumer_price": 25800,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Tepung Terigu",
+   "date": "2026-01-01",
+   "national_consumer_price": 11700,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Tepung Terigu",
+   "date": "2026-01-02",
+   "national_consumer_price": 11700,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Tepung Terigu",
+   "date": "2026-01-03",
+   "national_consumer_price": 11650,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Tepung Terigu",
+   "date": "2026-01-04",
+   "national_consumer_price": 11650,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Tepung Terigu",
+   "date": "2026-01-05",
+   "national_consumer_price": 11550,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Tepung Terigu",
+   "date": "2026-01-06",
+   "national_consumer_price": 11600,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Tepung Terigu",
+   "date": "2026-01-07",
+   "national_consumer_price": 11650,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Tepung Terigu",
+   "date": "2026-01-08",
+   "national_consumer_price": 11650,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Tepung Terigu",
+   "date": "2026-01-09",
+   "national_consumer_price": 11650,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Tepung Terigu",
+   "date": "2026-01-10",
+   "national_consumer_price": 11550,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Tepung Terigu",
+   "date": "2026-01-11",
+   "national_consumer_price": 11550,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Tepung Terigu",
+   "date": "2026-01-12",
+   "national_consumer_price": 11600,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Tepung Terigu",
+   "date": "2026-01-13",
+   "national_consumer_price": 11500,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Tepung Terigu",
+   "date": "2026-01-14",
+   "national_consumer_price": 11450,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Tepung Terigu",
+   "date": "2026-01-15",
+   "national_consumer_price": 11550,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Tepung Terigu",
+   "date": "2026-01-16",
+   "national_consumer_price": 11500,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Tepung Terigu",
+   "date": "2026-01-17",
+   "national_consumer_price": 11450,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Tepung Terigu",
+   "date": "2026-01-18",
+   "national_consumer_price": 11400,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Tepung Terigu",
+   "date": "2026-01-19",
+   "national_consumer_price": 11450,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Tepung Terigu",
+   "date": "2026-01-20",
+   "national_consumer_price": 11450,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Tepung Terigu",
+   "date": "2026-01-21",
+   "national_consumer_price": 11400,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Tepung Terigu",
+   "date": "2026-01-22",
+   "national_consumer_price": 11350,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Tepung Terigu",
+   "date": "2026-01-23",
+   "national_consumer_price": 11400,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Tepung Terigu",
+   "date": "2026-01-24",
+   "national_consumer_price": 11550,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Tepung Terigu",
+   "date": "2026-01-25",
+   "national_consumer_price": 11500,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Tepung Terigu",
+   "date": "2026-01-26",
+   "national_consumer_price": 11600,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Tepung Terigu",
+   "date": "2026-01-27",
+   "national_consumer_price": 11550,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Tepung Terigu",
+   "date": "2026-01-28",
+   "national_consumer_price": 11450,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Tepung Terigu",
+   "date": "2026-01-29",
+   "national_consumer_price": 11500,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Tepung Terigu",
+   "date": "2026-01-30",
+   "national_consumer_price": 11700,
+   "unit": "kg"
+  },
+  {
+   "commodity_name": "Tepung Terigu",
+   "date": "2026-01-31",
+   "national_consumer_price": 11700,
+   "unit": "kg"
+  }
+ ]
+}
