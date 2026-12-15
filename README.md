@@ -134,6 +134,18 @@ streamlit run dashboard/app.py
 
 Dashboard tersedia di <http://localhost:8501>.
 
+### Menampilkan dashboard tanpa database
+
+Jika PostgreSQL tidak terjangkau, misalnya di Streamlit Community Cloud, dashboard membaca snapshot data mart di `dashboard/snapshot/`. Header dashboard akan menampilkan keterangan "Snapshot data, tanpa koneksi database".
+
+Perbarui snapshot setelah ETL menghasilkan data baru:
+
+```bash
+python dashboard/export_snapshot.py
+```
+
+Untuk memakai database lain, isi variabel `DW_HOST`, `DW_PORT`, `DW_DB`, `DW_USER`, dan `DW_PASSWORD`. Jika `DW_HOST` diisi, snapshot tidak dipakai dan kegagalan koneksi ditampilkan sebagai error.
+
 ### Menjalankan ETL lewat Airflow
 
 Sebagai pengganti langkah 4, ETL bisa dijalankan dari Airflow:

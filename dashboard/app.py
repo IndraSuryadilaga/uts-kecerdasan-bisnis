@@ -111,6 +111,8 @@ K = kpi.compute_kpis(dist, sales, proc, prod)
 
 # status pipeline & kesegaran data
 CHIPS = [style.icon("calendar") + fmt_date_range(d0, d1)]
+if data.using_snapshot():
+    CHIPS.append("Snapshot data, tanpa koneksi database")
 if len(status):
     s_ = status.iloc[0]
     complete = bool(s_["is_complete"])
